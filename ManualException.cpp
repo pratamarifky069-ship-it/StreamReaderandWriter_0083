@@ -1,6 +1,7 @@
 #include <iostream>
 using namespace std;
 
+//program contoh exception yang dibuat secara manual
 int main()
 {
     //membuat isi dari try untuk pengujian error
