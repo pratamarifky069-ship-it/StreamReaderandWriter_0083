@@ -3,6 +3,7 @@
 #include <string>
 using namespace std;
 
+//program membaca dan menulis file teks
 int main()
 {
     //deklarasi variabel baris untuk menyimpan data string
@@ -47,6 +48,7 @@ int main()
         infile.close();
     }
     //kondisi jika file tidak ada
-    else cout << "Unable to open file";
+    else
+        cout << "Unable to open file";
     return 0;
 }
