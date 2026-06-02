@@ -3,6 +3,7 @@
 #include <array>
 using namespace std;
 
+//program contoh penggunaan exception standart
 int main()
 {
    cout << "Awal program" << endl;  //penanda 1
