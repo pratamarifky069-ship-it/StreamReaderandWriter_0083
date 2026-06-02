@@ -7,6 +7,8 @@ using namespace std;
 int main()
 {
    cout << "Awal program" << endl;  //penanda 1
+
+   //blok try digunakan untuk mendeteksi kemungkinan error
    try
    {
     //array berisi 3 elemen dengan index 0 sampai 2
