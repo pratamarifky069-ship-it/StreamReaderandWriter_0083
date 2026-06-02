@@ -9,7 +9,7 @@ int main()
    cout << "Awal program" << endl;  //penanda 1
    try
    {
-    //deklarasi array data dengan panjang index 3
+    //array berisi 3 elemen dengan index 0 sampai 2
     array <int, 3> data = {1, 2, 3};
     //memanggil array element ke-5 yang berarti akan terjadi error
     cout << data.at(5) << endl;
