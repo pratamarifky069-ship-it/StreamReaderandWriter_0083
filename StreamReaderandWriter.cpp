@@ -28,7 +28,7 @@ int main()
         //menulis dan memasukkan nilai dari variabel baris ke dalam file
         outfile << baris << endl;
     }
-    //menutup file setelah penulisan selesai
+    //menutup file setelah proses penulisan selesai
     outfile.close();
 
     //membuka file untuk proses pembacaan
