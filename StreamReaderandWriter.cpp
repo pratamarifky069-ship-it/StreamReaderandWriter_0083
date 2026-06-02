@@ -9,7 +9,7 @@ int main()
     //deklarasi variabel baris untuk menyimpan data string
     string baris;
 
-    //membuka file dalam mode menulis
+    //membuka file untuk proses penulisan
     ofstream outfile;
     //menunjuk ke sebuah nama file
     outfile.open("contohfile.txt");
