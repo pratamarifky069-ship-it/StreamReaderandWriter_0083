@@ -17,6 +17,7 @@ int main()
     cout << ">= Menulis file, \'q\' untuk keluar" << endl;
 
     //unlimited loop untuk menulis file
+    //perulangan input data ke file
     while (true)
     {
         cout << "- ";
