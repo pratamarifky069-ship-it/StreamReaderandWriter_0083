@@ -3,6 +3,7 @@
 #include <string>
 using namespace std;
 
+//program membuat file berdasarkan nama yang dimasukkan pengguna
 int main()
 {
     //deklarasi variabel baris dan NamaFile
