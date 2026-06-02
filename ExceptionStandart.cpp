@@ -17,6 +17,7 @@ int main()
     cout << data.at(5) << endl;
    } 
    //kondisi jika terjadi error didalam try
+   //blok catch dijalankan ketika exception terjadi
    catch (exception& e)
    {
     cout << e.what() << endl;
