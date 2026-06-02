@@ -30,7 +30,7 @@ int main()
     //menutup file setelah penulisan selesai
     outfile.close();
 
-    //membuka file dalam mode membaca
+    //membuka file untuk proses pembacaan
     ifstream infile;
     //menunjuk ke sebuah file
     infile.open("contohfile.txt");
