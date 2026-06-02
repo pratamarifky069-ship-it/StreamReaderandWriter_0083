@@ -11,6 +11,7 @@ int main()
 
     //membuat input untuk menangkap nama file
     cout << "Masukkan nama file : ";
+    //meminta pengguna memasukkan nama file
     cin >> NamaFile;
 
     //membuat file dalam mode menuis
