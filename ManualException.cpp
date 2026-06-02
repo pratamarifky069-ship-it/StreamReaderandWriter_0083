@@ -16,7 +16,7 @@ int main()
     {
         cout << "Pengecualian akan di eksekusi" << endl;
     }
-    //kondisi jika throw bertipe data selain integer
+    //menangani semua jenis exception
     catch (...)
     {
         cout << "default pengecualian dieksekusi" << endl;
