@@ -11,7 +11,7 @@ int main()
         //throw 0.5;    //melempar exception bertipe double
         cout << "Pernyataan tidak akan ditampilkan" << endl;
     }
-    //kondisi jika throw yang bertipe data integer
+    //menangani exception bertipe integer
     catch (int a)
     {
         cout << "Pengecualian akan di eksekusi" << endl;
